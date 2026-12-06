@@ -1,0 +1,6 @@
+{
+  "name": "Sem3 ExamPrep Studio",
+  "description": "Interactive B.Tech Semester III study platform for Data Structure, COA, Digital Electronics, DSTL, and Python Programming with unit-wise quizzes, timed tests, long-form explanations, SM-2 spaced repetition, standalone formula sheets, analytics, AI weak-area feedback, and offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
